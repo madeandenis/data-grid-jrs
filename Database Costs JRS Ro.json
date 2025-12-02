@@ -1,0 +1,163 @@
+{
+  "Proiect 1": [
+    {
+      "Nume proiect ABC": "Perioada 01.01.2025-31.05.2025 (5 luni)",
+      "Column2": "LEI",
+      "L1": "Ianuarie 25",
+      "L2": "Februarie 25",
+      "L3": "Martie 25",
+      "L4": "Aprilie 25",
+      "L5": "Mai 25"
+    },
+    {
+      "Nume proiect ABC": "Resurse Umane - Directe",
+      "Column2": 200000,
+      "L1": 30000,
+      "L2": 30000,
+      "L3": 30000,
+      "L4": 30000,
+      "L5": 30000,
+      "children": [
+        {
+          "Nume proiect ABC": "Manager Proiect",
+          "Column2": 50000,
+          "L1": 10000,
+          "L2": 10000,
+          "L3": 10000,
+          "L4": 10000,
+          "L5": 10000
+        },
+        {
+          "Nume proiect ABC": "Expert Financiar",
+          "Column2": 40000,
+          "L1": 8000,
+          "L2": 8000,
+          "L3": 8000,
+          "L4": 8000,
+          "L5": 8000
+        },
+        {
+          "Nume proiect ABC": "Asistent Proiect",
+          "Column2": 30000,
+          "L1": 6000,
+          "L2": 6000,
+          "L3": 6000,
+          "L4": 6000,
+          "L5": 6000
+        },
+        {
+          "Nume proiect ABC": "Expert Tehnic",
+          "Column2": 30000,
+          "L1": 6000,
+          "L2": 6000,
+          "L3": 6000,
+          "L4": 6000,
+          "L5": 6000
+        }
+      ]
+    },
+    {
+      "Nume proiect ABC": "Costuri Administrative - Directe",
+      "Column2": 35000,
+      "L1": 5000,
+      "L2": 5000,
+      "L3": 5000,
+      "L4": 5000,
+      "L5": 5000,
+      "children": [
+        {
+          "Nume proiect ABC": "Chirie Birou",
+          "Column2": 10000,
+          "L1": 2000,
+          "L2": 2000,
+          "L3": 2000,
+          "L4": 2000,
+          "L5": 2000
+        },
+        {
+          "Nume proiect ABC": "Utilitati (Apa, Gaz, Electricitate)",
+          "Column2": 7500,
+          "L1": 1500,
+          "L2": 1500,
+          "L3": 1500,
+          "L4": 1500,
+          "L5": 1500
+        },
+        {
+          "Nume proiect ABC": "Consumabile",
+          "Column2": 2500,
+          "L1": 500,
+          "L2": 500,
+          "L3": 500,
+          "L4": 500,
+          "L5": 500
+        },
+        {
+          "Nume proiect ABC": "Comunicatii (Internet, Telefon)",
+          "Column2": 5000,
+          "L1": 1000,
+          "L2": 1000,
+          "L3": 1000,
+          "L4": 1000,
+          "L5": 1000
+        }
+      ]
+    },
+    {
+      "Nume proiect ABC": "Activitati si Evenimente - Directe",
+      "Column2": 80000,
+      "L1": 12000,
+      "L2": 12000,
+      "L3": 12000,
+      "L4": 12000,
+      "L5": 12000,
+      "children": [
+        {
+          "Nume proiect ABC": "Inchiriere Sala",
+          "Column2": 15000,
+          "L1": 3000,
+          "L2": 3000,
+          "L3": 3000,
+          "L4": 3000,
+          "L5": 3000
+        },
+        {
+          "Nume proiect ABC": "Catering",
+          "Column2": 20000,
+          "L1": 4000,
+          "L2": 4000,
+          "L3": 4000,
+          "L4": 4000,
+          "L5": 4000
+        },
+        {
+          "Nume proiect ABC": "Materiale Promotionale",
+          "Column2": 10000,
+          "L1": 2000,
+          "L2": 2000,
+          "L3": 2000,
+          "L4": 2000,
+          "L5": 2000
+        },
+        {
+          "Nume proiect ABC": "Transport Participanti",
+          "Column2": 10000,
+          "L1": 2000,
+          "L2": 2000,
+          "L3": 2000,
+          "L4": 2000,
+          "L5": 2000
+        },
+        {
+          "Nume proiect ABC": "Cazare Participanti",
+          "Column2": 5000,
+          "L1": 1000,
+          "L2": 1000,
+          "L3": 1000,
+          "L4": 1000,
+          "L5": 1000
+        }
+      ]
+    }
+  ]
+}
